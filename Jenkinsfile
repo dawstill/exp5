@@ -6,9 +6,10 @@ pipeline {
                 sh 'javac HelloWorld.java'
             }
         }
-        stage('Run') {
+        stage('Run Addition') {
             steps {
-                sh 'java HelloWorld'
+
+                sh 'java HelloWorld 20 30'
             }
         }
     }
